@@ -8,7 +8,7 @@
 
 RelatêÂ³rio de pesquisa sobre o lanêÂ§amento do **Claude Opus 4.8** (Anthropic), publicado via GitHub Pages.
 
-ê°Å¸ââ **PêÂ¡gina:** https://inematds.github.io/opus48/
+ê°Å¸ââ **PêÂ¡gina:** https://linnoff88-dev.github.io/arckhe-/
 
 ## Resumo
 
@@ -40,7 +40,7 @@ A Anthropic lanêÂ§ou o **Claude Opus 4.8** (`claude-opus-4-8`) em **28/05/2
 
 Pesquisa multi-fonte com verificaêÂ§êÂ£o adversarial: 5 êÂ¢ngulos de busca êÂ· 20 fontes êÂ· 100 alegaêÂ§êÂµes extraêÂ­das êÂ· 25 verificadas por votaêÂ§êÂ£o 3-vias ê¢â â **25 confirmadas, 0 refutadas**.
 
-> **Ressalva:** benchmarks sêÂ£o auto-reportados pela Anthropic, sem auditoria independente em escala. RelatêÂ³rio produzido em 30/05/2026 (cobertura de lanêÂ§amento). Fontes e ressalvas completas na [pêÂ¡gina](https://inematds.github.io/opus48/).
+> **Ressalva:** benchmarks sêÂ£o auto-reportados pela Anthropic, sem auditoria independente em escala. RelatêÂ³rio produzido em 30/05/2026 (cobertura de lanêÂ§amento). Fontes e ressalvas completas na [pêÂ¡gina](https://linnoff88-dev.github.io/arckhe-/).
 
 ---
 

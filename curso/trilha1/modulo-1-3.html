@@ -85,7 +85,7 @@
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
       <span class="inline-block px-3 py-1 bg-emerald-500/20 text-emerald-400 text-xs font-semibold rounded-full mb-4">MÓDULO 1.3</span>
       <h1 class="text-3xl sm:text-4xl font-bold mb-4">📜 A janela de 1M de tokens</h1>
-      <p class="text-lg text-neutral-400 max-w-3xl">O que cabe em um milhão de tokens, como os limites mudam por plataforma e por que contexto grande precisa de cache para não sair caro.</p>
+      <p class="text-lg text-neutral-400 max-w-3xl">O que cabe em um milhêo de tokens, como os limites mudam por plataforma e por que contexto grande precisa de cache para nêo sair caro.</p>
       <div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
         <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">6</div><div class="text-xs text-neutral-400">Tópicos</div></div>
         <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">30</div><div class="text-xs text-neutral-400">Minutos</div></div>
@@ -99,7 +99,7 @@
 
     <section id="topico-1" class="mb-16">
       <div class="flex items-center space-x-4 mb-6"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">1</span><h2 class="text-2xl font-bold">📏 O que é 1M de contexto</h2></div>
-      <p class="text-neutral-300 mb-6 leading-relaxed">O Opus 4.8 suporta <strong class="text-emerald-400">1 milhão de tokens</strong> de contexto por padrão na Claude API, no Amazon Bedrock e no Google Vertex AI, com <strong class="text-emerald-400">128k de saída</strong>.</p>
+      <p class="text-neutral-300 mb-6 leading-relaxed">O Opus 4.8 suporta <strong class="text-emerald-400">1 milhêo de tokens</strong> de contexto por padrêo na Claude API, no Amazon Bedrock e no Google Vertex AI, com <strong class="text-emerald-400">128k de saída</strong>.</p>
       <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-6">
         <div class="bg-dark-800 rounded-lg p-4 border border-dark-600 text-center"><div class="text-2xl font-bold text-emerald-400">1M</div><div class="text-xs text-neutral-400">tokens de entrada</div></div>
         <div class="bg-dark-800 rounded-lg p-4 border border-dark-600 text-center"><div class="text-2xl font-bold text-emerald-400">128k</div><div class="text-xs text-neutral-400">tokens de saída</div></div>
@@ -111,22 +111,22 @@
     <section id="topico-2" class="mb-16">
       <div class="flex items-center space-x-4 mb-6"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">2</span><h2 class="text-2xl font-bold">🏢 O limite no Foundry</h2></div>
       <p class="text-neutral-300 mb-6 leading-relaxed">Nem toda plataforma entrega 1M: no <strong class="text-emerald-400">Microsoft Foundry</strong> o contexto é limitado a <strong class="text-emerald-400">200k tokens</strong>.</p>
-      <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6"><h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">⚠️</span> Atenção</h3><p class="text-neutral-300">Se o seu caso depende de contexto enorme, prefira Claude API, Bedrock ou Vertex AI. No Foundry, planeje para 200k.</p></div>
+      <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6"><h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">⚠️</span> Atençêo</h3><p class="text-neutral-300">Se o seu caso depende de contexto enorme, prefira Claude API, Bedrock ou Vertex AI. No Foundry, planeje para 200k.</p></div>
     </section>
 
     <section id="topico-3" class="mb-16">
-      <div class="flex items-center space-x-4 mb-6"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">3</span><h2 class="text-2xl font-bold">🗜️ Compactação de contexto</h2></div>
-      <p class="text-neutral-300 mb-6 leading-relaxed">Em sessões longas, o modelo às vezes precisa <strong class="text-emerald-400">compactar</strong> o contexto. O 4.8 melhora isso: menos compactações e melhor recuperação depois delas.</p>
+      <div class="flex items-center space-x-4 mb-6"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">3</span><h2 class="text-2xl font-bold">🗜️ Compactaçêo de contexto</h2></div>
+      <p class="text-neutral-300 mb-6 leading-relaxed">Em sessões longas, o modelo às vezes precisa <strong class="text-emerald-400">compactar</strong> o contexto. O 4.8 melhora isso: menos compactações e melhor recuperaçêo depois delas.</p>
       <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-        <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6"><h4 class="font-bold text-emerald-400 mb-4">✓ Ganhos do 4.8</h4><ul class="space-y-3 text-neutral-300"><li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Menos compactações ("fewer compactions")</span></li><li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Melhor recuperação após compactar</span></li></ul></div>
-        <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6"><h4 class="font-bold text-red-400 mb-4">✗ Por que importa</h4><ul class="space-y-3 text-neutral-300"><li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Compactar demais perde informação</span></li><li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Recuperação ruim quebra agentes longos</span></li></ul></div>
+        <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6"><h4 class="font-bold text-emerald-400 mb-4">✓ Ganhos do 4.8</h4><ul class="space-y-3 text-neutral-300"><li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Menos compactações ("fewer compactions")</span></li><li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Melhor recuperaçêo após compactar</span></li></ul></div>
+        <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6"><h4 class="font-bold text-red-400 mb-4">✗ Por que importa</h4><ul class="space-y-3 text-neutral-300"><li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Compactar demais perde informaçêo</span></li><li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Recuperaçêo ruim quebra agentes longos</span></li></ul></div>
       </div>
     </section>
 
     <section id="topico-4" class="mb-16">
       <div class="flex items-center space-x-4 mb-6"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">4</span><h2 class="text-2xl font-bold">📈 GraphWalks 1M</h2></div>
-      <p class="text-neutral-300 mb-6 leading-relaxed">Contexto grande só vale se for <strong class="text-emerald-400">usável</strong>. No benchmark GraphWalks em janela de 1M, o 4.8 marca <strong class="text-emerald-400">F1 de 68,1%</strong>, medindo recuperação de informação espalhada pela janela inteira.</p>
-      <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6"><h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center"><span class="mr-2">📊</span> O que o número diz</h3><ul class="space-y-2 text-neutral-300"><li class="flex items-start space-x-2"><span class="text-blue-400 mt-1">•</span><span>GraphWalks testa "achar e conectar" pontos distantes no contexto</span></li><li class="flex items-start space-x-2"><span class="text-blue-400 mt-1">•</span><span>F1 68,1% indica que a janela de 1M é aproveitável, não decorativa</span></li></ul></div>
+      <p class="text-neutral-300 mb-6 leading-relaxed">Contexto grande só vale se for <strong class="text-emerald-400">usável</strong>. No benchmark GraphWalks em janela de 1M, o 4.8 marca <strong class="text-emerald-400">F1 de 68,1%</strong>, medindo recuperaçêo de informaçêo espalhada pela janela inteira.</p>
+      <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6"><h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center"><span class="mr-2">📊</span> O que o número diz</h3><ul class="space-y-2 text-neutral-300"><li class="flex items-start space-x-2"><span class="text-blue-400 mt-1">•</span><span>GraphWalks testa "achar e conectar" pontos distantes no contexto</span></li><li class="flex items-start space-x-2"><span class="text-blue-400 mt-1">•</span><span>F1 68,1% indica que a janela de 1M é aproveitável, nêo decorativa</span></li></ul></div>
     </section>
 
     <section id="topico-5" class="mb-16">
@@ -134,7 +134,7 @@
       <p class="text-neutral-300 mb-6 leading-relaxed">Onde a janela grande paga a conta:</p>
       <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
         <div class="bg-dark-800 rounded-lg p-5 border border-dark-600"><div class="text-emerald-400 font-semibold mb-1">📦 Repositórios inteiros</div><p class="text-sm text-neutral-300">Análise global sem chunking.</p></div>
-        <div class="bg-dark-800 rounded-lg p-5 border border-dark-600"><div class="text-emerald-400 font-semibold mb-1">📄 Contratos longos</div><p class="text-sm text-neutral-300">Revisão com visão do documento todo.</p></div>
+        <div class="bg-dark-800 rounded-lg p-5 border border-dark-600"><div class="text-emerald-400 font-semibold mb-1">📄 Contratos longos</div><p class="text-sm text-neutral-300">Revisêo com visêo do documento todo.</p></div>
         <div class="bg-dark-800 rounded-lg p-5 border border-dark-600"><div class="text-emerald-400 font-semibold mb-1">💬 Históricos de suporte</div><p class="text-sm text-neutral-300">Contexto completo do cliente.</p></div>
         <div class="bg-dark-800 rounded-lg p-5 border border-dark-600"><div class="text-emerald-400 font-semibold mb-1">🤖 Sessões de agente</div><p class="text-sm text-neutral-300">Horas de trabalho sem perder o fio.</p></div>
       </div>
@@ -150,9 +150,9 @@
       <div class="bg-gradient-to-br from-emerald-900/40 via-dark-800 to-dark-800 rounded-xl border border-emerald-500/30 p-8">
         <h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">📌</span> Resumo do Módulo</h2>
         <div class="space-y-4 mb-8">
-          <div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">✓</span><div><strong class="text-white">1M por padrão</strong><span class="text-neutral-400"> — API, Bedrock e Vertex; 128k de saída.</span></div></div>
-          <div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">✓</span><div><strong class="text-white">Foundry = 200k</strong><span class="text-neutral-400"> — única exceção relevante.</span></div></div>
-          <div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">✓</span><div><strong class="text-white">Compactação melhor</strong><span class="text-neutral-400"> — menos vezes e melhor recuperação.</span></div></div>
+          <div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">✓</span><div><strong class="text-white">1M por padrêo</strong><span class="text-neutral-400"> — API, Bedrock e Vertex; 128k de saída.</span></div></div>
+          <div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">✓</span><div><strong class="text-white">Foundry = 200k</strong><span class="text-neutral-400"> — única exceçêo relevante.</span></div></div>
+          <div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">✓</span><div><strong class="text-white">Compactaçêo melhor</strong><span class="text-neutral-400"> — menos vezes e melhor recuperaçêo.</span></div></div>
           <div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">✓</span><div><strong class="text-white">Grande ≠ grátis</strong><span class="text-neutral-400"> — combine com cache.</span></div></div>
         </div>
         <div class="bg-dark-800/50 rounded-lg p-4 mb-8"><h3 class="font-semibold text-emerald-400 mb-2">Próximo Módulo:</h3><p class="text-neutral-300">1.4 — Controle de esforço (Low → Max)</p></div>

@@ -100,9 +100,9 @@
 Tarefa:
 1. Mapeie a arquitetura em 5 bullets.
 2. Aponte os 5 riscos mais graves (bug, segurança, performance), com arquivo e trecho.
-3. Para cada risco, proponha a correção mínima.
+3. Para cada risco, proponha a correçêo mínima.
 
-Não resuma o código de volta; vá direto às conclusões.
+Nêo resuma o código de volta; vá direto às conclusões.
 
 [COLE AQUI O REPOSITÓRIO]</pre>
     </div>
@@ -120,7 +120,7 @@ Problema: [DESCREVA O PROBLEMA]
 Antes da resposta final:
 - Liste as hipóteses e o que pode dar errado.
 - Considere ao menos 2 abordagens e escolha a melhor com justificativa.
-Só então dê a resposta final, marcada com "RESPOSTA:".
+Só entêo dê a resposta final, marcada com "RESPOSTA:".
 
 (No claude.ai, defina o nível de esforço como Extra ou Max.)</pre>
     </div>
@@ -134,7 +134,7 @@ Só então dê a resposta final, marcada com "RESPOSTA:".
       <pre class="prompt-box font-mono text-sm text-neutral-300 bg-dark-900 p-5 overflow-x-auto">Você é um agente autônomo executando uma tarefa de longo horizonte.
 
 OBJETIVO: [O QUE PRECISA SER ENTREGUE]
-RESTRIÇÕES: [LIMITES, FERRAMENTAS PERMITIDAS, O QUE NÃO FAZER]
+RESTRIÇÕES: [LIMITES, FERRAMENTAS PERMITIDAS, O QUE NêO FAZER]
 CRITÉRIO DE PARADA: [COMO SABER QUE TERMINOU]
 
 Trabalhe em etapas. Ao fim de cada etapa, registre:
@@ -147,16 +147,16 @@ Se ficar bloqueado, declare o bloqueio em vez de adivinhar.</pre>
     <!-- PROMPT 4 -->
     <div class="bg-dark-800 rounded-xl border border-dark-600 mb-6 overflow-hidden">
       <div class="p-5 border-b border-dark-600 flex items-center justify-between">
-        <div class="flex items-center space-x-3"><span class="text-lg">🛡️</span><h3 class="font-semibold">Autorrevisão de código (pega os próprios erros)</h3></div>
+        <div class="flex items-center space-x-3"><span class="text-lg">🛡️</span><h3 class="font-semibold">Autorrevisêo de código (pega os próprios erros)</h3></div>
         <button onclick="copyPrompt(this)" class="px-3 py-1.5 text-sm bg-emerald-600 hover:bg-emerald-500 text-white rounded-lg transition-colors">Copiar</button>
       </div>
-      <pre class="prompt-box font-mono text-sm text-neutral-300 bg-dark-900 p-5 overflow-x-auto">Implemente: [DESCREVA A FUNÇÃO/RECURSO]
+      <pre class="prompt-box font-mono text-sm text-neutral-300 bg-dark-900 p-5 overflow-x-auto">Implemente: [DESCREVA A FUNÇêO/RECURSO]
 
 Depois de escrever o código:
 1. Revise-o criticamente como se fosse de outra pessoa.
-2. Liste bugs, edge cases não tratados e suposições frágeis.
+2. Liste bugs, edge cases nêo tratados e suposições frágeis.
 3. Reescreva corrigindo o que encontrou.
-Entregue a versão final + a lista do que corrigiu.</pre>
+Entregue a versêo final + a lista do que corrigiu.</pre>
     </div>
 
     <!-- PROMPT 5 -->
@@ -168,8 +168,8 @@ Entregue a versão final + a lista do que corrigiu.</pre>
       <pre class="prompt-box font-mono text-sm text-neutral-300 bg-dark-900 p-5 overflow-x-auto">Resuma o documento abaixo em 10 bullets.
 
 Regras:
-- Cada bullet deve citar a seção/página de origem.
-- Não invente nada que não esteja no texto.
+- Cada bullet deve citar a seçêo/página de origem.
+- Nêo invente nada que nêo esteja no texto.
 - Marque com [INCERTO] qualquer ponto ambíguo.
 
 [COLE O DOCUMENTO]</pre>
@@ -185,7 +185,7 @@ Regras:
 
 Regras de acionamento:
 - Use uma ferramenta sempre que precisar de dado externo ou efeito colateral.
-- Não invente resultados que uma ferramenta deveria fornecer.
+- Nêo invente resultados que uma ferramenta deveria fornecer.
 - Antes de cada chamada, diga em 1 linha por que vai chamá-la.
 
 Tarefa: [DESCREVA A TAREFA]</pre>
@@ -193,7 +193,7 @@ Tarefa: [DESCREVA A TAREFA]</pre>
 
     <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-10">
       <h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">💡</span> Dica</h3>
-      <p class="text-neutral-300">Esses prompts são pontos de partida. Para tarefas recorrentes com contexto grande, combine-os com prompt caching (Trilha 2) para cortar até ~90% do custo.</p>
+      <p class="text-neutral-300">Esses prompts sêo pontos de partida. Para tarefas recorrentes com contexto grande, combine-os com prompt caching (Trilha 2) para cortar até ~90% do custo.</p>
     </div>
 
     <div class="flex flex-col sm:flex-row gap-4">

@@ -98,12 +98,12 @@
       </div>
       <pre class="prompt-box font-mono text-sm text-neutral-300 bg-dark-900 p-5 overflow-x-auto">Você está operando em fast mode (baixa latência, alto volume).
 
-Tarefa: [DESCREVA A TAREFA DE CLASSIFICAÇÃO/EXTRAÇÃO/TRIAGEM]
+Tarefa: [DESCREVA A TAREFA DE CLASSIFICAÇêO/EXTRAÇêO/TRIAGEM]
 
 Regras:
 - Responda SOMENTE no formato solicitado abaixo — sem explicações, sem contexto extra.
-- Se não tiver certeza, use a categoria "INDEFINIDO".
-- Processe um item por vez; não agrupe.
+- Se nêo tiver certeza, use a categoria "INDEFINIDO".
+- Processe um item por vez; nêo agrupe.
 
 Formato de saída:
 {"id": "[ID_DO_ITEM]", "categoria": "[CATEGORIA]", "confianca": "alta|media|baixa"}
@@ -127,16 +127,16 @@ Subagentes disponíveis:
 - Agente B — [ESPECIALIDADE E QUANDO USAR]
 - Agente C — [ESPECIALIDADE E QUANDO USAR]
 
-Regras de orquestração:
+Regras de orquestraçêo:
 1. A cada etapa, avalie o resultado atual e decida qual subagente acionar em seguida.
-2. Não assuma que o fluxo é linear — bifurque quando necessário.
+2. Nêo assuma que o fluxo é linear — bifurque quando necessário.
 3. Se um subagente retornar resultado insuficiente, acione-o novamente com contexto adicional.
 4. Ao final, consolide os resultados de todos os subagentes numa entrega única.
 
 Estado atual do workflow:
 [COLE O CONTEXTO / RESULTADO DA ETAPA ANTERIOR]
 
-Próxima ação:</pre>
+Próxima açêo:</pre>
     </div>
 
     <!-- PROMPT 3 -->
@@ -149,16 +149,16 @@ Próxima ação:</pre>
 
 Plataformas disponíveis:
 - Claude API direta (Anthropic): contexto 1M, preço direto, sem intermediário
-- Amazon Bedrock: contexto 1M, integração AWS nativa, compliance enterprise
-- Google Vertex AI: contexto 1M, integração GCP, MLOps nativo
-- Microsoft Foundry: contexto 200k (limitação), integração Azure/M365
+- Amazon Bedrock: contexto 1M, integraçêo AWS nativa, compliance enterprise
+- Google Vertex AI: contexto 1M, integraçêo GCP, MLOps nativo
+- Microsoft Foundry: contexto 200k (limitaçêo), integraçêo Azure/M365
 
 Requisitos do projeto:
 - Tamanho máximo do contexto por chamada: [XX tokens]
 - Infraestrutura atual da empresa: [AWS / GCP / Azure / nenhuma]
 - Requisitos de compliance: [HIPAA / SOC2 / nenhum]
 - Volume estimado: [chamadas/dia]
-- Prioridade principal: [custo / latência / integração / compliance]
+- Prioridade principal: [custo / latência / integraçêo / compliance]
 
 Recomende a plataforma mais adequada com justificativa em 3 bullets.</pre>
     </div>
@@ -166,35 +166,35 @@ Recomende a plataforma mais adequada com justificativa em 3 bullets.</pre>
     <!-- PROMPT 4 -->
     <div class="bg-dark-800 rounded-xl border border-dark-600 mb-6 overflow-hidden">
       <div class="p-5 border-b border-dark-600 flex items-center justify-between">
-        <div class="flex items-center space-x-3"><span class="text-lg">🛡️</span><h3 class="font-semibold">Autorrevisão de confiabilidade do output</h3></div>
+        <div class="flex items-center space-x-3"><span class="text-lg">🛡️</span><h3 class="font-semibold">Autorrevisêo de confiabilidade do output</h3></div>
         <button onclick="copyPrompt(this)" class="px-3 py-1.5 text-sm bg-purple-600 hover:bg-purple-500 text-white rounded-lg transition-colors">Copiar</button>
       </div>
       <pre class="prompt-box font-mono text-sm text-neutral-300 bg-dark-900 p-5 overflow-x-auto">[EXECUTE A TAREFA PRINCIPAL AQUI]
 
 ---
-Após entregar o resultado acima, execute obrigatoriamente esta autorrevisão:
+Após entregar o resultado acima, execute obrigatoriamente esta autorrevisêo:
 
 CHECKLIST DE CONFIABILIDADE:
 □ Algum dado, número ou fato foi assumido sem estar explícito no input? → Marque como [ASSUMIDO]
-□ Há afirmações que poderiam ser verificadas mas não foram? → Marque como [NÃO VERIFICADO]
-□ O código/lógica tem edge cases não tratados? → Liste-os
-□ A resposta contradiz alguma parte do contexto fornecido? → Aponte a contradição
+□ Há afirmações que poderiam ser verificadas mas nêo foram? → Marque como [NêO VERIFICADO]
+□ O código/lógica tem edge cases nêo tratados? → Liste-os
+□ A resposta contradiz alguma parte do contexto fornecido? → Aponte a contradiçêo
 
-Entregue: resultado + checklist preenchido + lista de itens que requerem validação humana.</pre>
+Entregue: resultado + checklist preenchido + lista de itens que requerem validaçêo humana.</pre>
     </div>
 
     <!-- PROMPT 5 -->
     <div class="bg-dark-800 rounded-xl border border-dark-600 mb-6 overflow-hidden">
       <div class="p-5 border-b border-dark-600 flex items-center justify-between">
-        <div class="flex items-center space-x-3"><span class="text-lg">🔄</span><h3 class="font-semibold">Migração 4.7 → 4.8 (revisão de código)</h3></div>
+        <div class="flex items-center space-x-3"><span class="text-lg">🔄</span><h3 class="font-semibold">Migraçêo 4.7 → 4.8 (revisêo de código)</h3></div>
         <button onclick="copyPrompt(this)" class="px-3 py-1.5 text-sm bg-purple-600 hover:bg-purple-500 text-white rounded-lg transition-colors">Copiar</button>
       </div>
       <pre class="prompt-box font-mono text-sm text-neutral-300 bg-dark-900 p-5 overflow-x-auto">Revise o código abaixo e aplique todas as mudanças necessárias para migrar do Claude 4.7 para o 4.8.
 
-Checklist de migração a aplicar:
+Checklist de migraçêo a aplicar:
 1. Trocar model ID: "claude-opus-4-7" → "claude-opus-4-8"
 2. Remover headers beta obsoletos (ex: "anthropic-beta": "system-prompt-v1")
-3. Confirmar que system prompt está inline no corpo da requisição (não em header)
+3. Confirmar que system prompt está inline no corpo da requisiçêo (nêo em header)
 4. Identificar qualquer uso de parâmetros ou endpoints depreciados
 
 Código original:
@@ -203,19 +203,19 @@ Código original:
 Entregue:
 - Código migrado completo
 - Lista de mudanças aplicadas (uma por linha)
-- Pontos que precisam de validação manual (evals, comportamento de prompts)</pre>
+- Pontos que precisam de validaçêo manual (evals, comportamento de prompts)</pre>
     </div>
 
     <!-- PROMPT 6 -->
     <div class="bg-dark-800 rounded-xl border border-dark-600 mb-6 overflow-hidden">
       <div class="p-5 border-b border-dark-600 flex items-center justify-between">
-        <div class="flex items-center space-x-3"><span class="text-lg">✅</span><h3 class="font-semibold">Checklist de validação pós-migração</h3></div>
+        <div class="flex items-center space-x-3"><span class="text-lg">✅</span><h3 class="font-semibold">Checklist de validaçêo pós-migraçêo</h3></div>
         <button onclick="copyPrompt(this)" class="px-3 py-1.5 text-sm bg-purple-600 hover:bg-purple-500 text-white rounded-lg transition-colors">Copiar</button>
       </div>
-      <pre class="prompt-box font-mono text-sm text-neutral-300 bg-dark-900 p-5 overflow-x-auto">Você é um engenheiro de QA validando a migração do Claude 4.7 para o 4.8 em produção.
+      <pre class="prompt-box font-mono text-sm text-neutral-300 bg-dark-900 p-5 overflow-x-auto">Você é um engenheiro de QA validando a migraçêo do Claude 4.7 para o 4.8 em produçêo.
 
 Contexto do sistema:
-- Aplicação: [DESCREVA O SISTEMA]
+- Aplicaçêo: [DESCREVA O SISTEMA]
 - Volume diário: [X chamadas/dia]
 - Casos de uso principais: [LISTE OS PRINCIPAIS USOS]
 - Plataforma: [API / Bedrock / Vertex / Foundry]
@@ -224,19 +224,19 @@ Execute o seguinte checklist e reporte o status de cada item:
 
 □ Model ID atualizado em todos os ambientes (dev/staging/prod)
 □ Headers beta removidos onde aplicável
-□ Suite de evals executada no novo modelo — taxa de aprovação: [X%]
+□ Suite de evals executada no novo modelo — taxa de aprovaçêo: [X%]
 □ Custo por chamada comparado (4.7 vs 4.8) — delta: [+/-X%]
 □ Latência p50 e p95 medidas — valores: [X ms / Y ms]
 □ Deploy canário (5-10%) monitorado por 48h — erros: [N]
 □ Runbooks e dashboards atualizados com novo model ID
-□ Data de migração registrada no changelog
+□ Data de migraçêo registrada no changelog
 
-Para cada item com status FALHOU, gere um plano de ação em 2 linhas.</pre>
+Para cada item com status FALHOU, gere um plano de açêo em 2 linhas.</pre>
     </div>
 
     <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-10">
       <h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">💡</span> Dica</h3>
-      <p class="text-neutral-300">Esses prompts são pontos de partida. Combine o Prompt 4 (autorrevisão) com qualquer outra tarefa complexa para reduzir sistematicamente a taxa de erros — especialmente útil em pipelines de agentes onde um erro se propaga por múltiplas etapas.</p>
+      <p class="text-neutral-300">Esses prompts sêo pontos de partida. Combine o Prompt 4 (autorrevisêo) com qualquer outra tarefa complexa para reduzir sistematicamente a taxa de erros — especialmente útil em pipelines de agentes onde um erro se propaga por múltiplas etapas.</p>
     </div>
 
     <div class="flex flex-col sm:flex-row gap-4">

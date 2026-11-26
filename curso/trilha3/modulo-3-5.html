@@ -120,7 +120,7 @@ model = "claude-opus-4-8"
 
     <section id="topico-2" class="mb-16">
       <div class="flex items-center space-x-4 mb-6"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">2</span><h2 class="text-2xl font-bold">System inline na API (sem header beta)</h2></div>
-      <p class="text-neutral-300 mb-6 leading-relaxed">No Opus 4.8, o parâmetro <strong class="text-purple-400"><code>system</code></strong> é aceito diretamente no corpo da requisição à API Messages — <strong>sem necessidade de header beta</strong>.</p>
+      <p class="text-neutral-300 mb-6 leading-relaxed">No Opus 4.8, o parâmetro <strong class="text-purple-400"><code>system</code></strong> é aceito diretamente no corpo da requisiçêo à API Messages — <strong>sem necessidade de header beta</strong>.</p>
       <div class="bg-dark-900 rounded-xl border border-dark-600 overflow-hidden mb-6">
         <div class="px-4 py-2 border-b border-dark-600 flex items-center space-x-2"><span class="w-3 h-3 rounded-full bg-red-500"></span><span class="w-3 h-3 rounded-full bg-yellow-500"></span><span class="w-3 h-3 rounded-full bg-green-500"></span><span class="text-xs text-neutral-500 ml-2">Python — system inline</span></div>
         <pre class="font-mono text-sm text-neutral-300 p-5 overflow-x-auto">
@@ -142,7 +142,7 @@ message = client.messages.create(
         <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">📊</span> Por que isso importa</h3>
         <ul class="space-y-2 text-neutral-300">
           <li class="flex items-start space-x-2"><span class="text-blue-400 mt-1">•</span><span>Remove dependência de headers experimentais que podem mudar ou ser removidos.</span></li>
-          <li class="flex items-start space-x-2"><span class="text-blue-400 mt-1">•</span><span>Simplifica o código de configuração do cliente HTTP.</span></li>
+          <li class="flex items-start space-x-2"><span class="text-blue-400 mt-1">•</span><span>Simplifica o código de configuraçêo do cliente HTTP.</span></li>
           <li class="flex items-start space-x-2"><span class="text-blue-400 mt-1">•</span><span>Compatível com todos os SDKs oficiais da Anthropic (Python, TypeScript, etc).</span></li>
         </ul>
       </div>
@@ -150,13 +150,13 @@ message = client.messages.create(
 
     <section id="topico-3" class="mb-16">
       <div class="flex items-center space-x-4 mb-6"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">3</span><h2 class="text-2xl font-bold">O que revalidar após migrar</h2></div>
-      <p class="text-neutral-300 mb-6 leading-relaxed">Mesmo sem breaking changes de API, o comportamento do modelo pode diferir. Estes são os pontos que merecem atenção.</p>
+      <p class="text-neutral-300 mb-6 leading-relaxed">Mesmo sem breaking changes de API, o comportamento do modelo pode diferir. Estes sêo os pontos que merecem atençêo.</p>
       <div class="space-y-4 mb-6">
         <div class="flex items-start space-x-4">
           <div class="flex-shrink-0 w-12 h-12 rounded-full bg-purple-500/20 flex items-center justify-center"><span class="text-purple-400 font-bold">A</span></div>
           <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
             <h4 class="font-semibold text-white mb-2">Prompts sensíveis ao estilo</h4>
-            <p class="text-neutral-300 text-sm">Se seus prompts dependem de comportamento de formatação específico (listas, markdown, tamanho de resposta), rode sua suite de evals antes de ir a produção.</p>
+            <p class="text-neutral-300 text-sm">Se seus prompts dependem de comportamento de formataçêo específico (listas, markdown, tamanho de resposta), rode sua suite de evals antes de ir a produçêo.</p>
           </div>
         </div>
         <div class="flex items-start space-x-4">
@@ -170,36 +170,36 @@ message = client.messages.create(
           <div class="flex-shrink-0 w-12 h-12 rounded-full bg-purple-500/20 flex items-center justify-center"><span class="text-purple-400 font-bold">C</span></div>
           <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
             <h4 class="font-semibold text-white mb-2">Comportamento de ferramentas (tool use)</h4>
-            <p class="text-neutral-300 text-sm">O 4.8 tem tool triggering mais confiável, mas pode acionar ferramentas com frequência diferente — revise os critérios de ativação nos seus agentes.</p>
+            <p class="text-neutral-300 text-sm">O 4.8 tem tool triggering mais confiável, mas pode acionar ferramentas com frequência diferente — revise os critérios de ativaçêo nos seus agentes.</p>
           </div>
         </div>
         <div class="flex items-start space-x-4">
           <div class="flex-shrink-0 w-12 h-12 rounded-full bg-purple-500/20 flex items-center justify-center"><span class="text-purple-400 font-bold">D</span></div>
           <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
             <h4 class="font-semibold text-white mb-2">Limite de contexto por plataforma</h4>
-            <p class="text-neutral-300 text-sm">Se você usa Microsoft Foundry, o contexto é limitado a 200k tokens (não 1M). Ajuste chunking e retrieval se necessário.</p>
+            <p class="text-neutral-300 text-sm">Se você usa Microsoft Foundry, o contexto é limitado a 200k tokens (nêo 1M). Ajuste chunking e retrieval se necessário.</p>
           </div>
         </div>
       </div>
     </section>
 
     <section id="topico-4" class="mb-16">
-      <div class="flex items-center space-x-4 mb-6"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">4</span><h2 class="text-2xl font-bold">Recepção da comunidade</h2></div>
+      <div class="flex items-center space-x-4 mb-6"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">4</span><h2 class="text-2xl font-bold">Recepçêo da comunidade</h2></div>
       <p class="text-neutral-300 mb-6 leading-relaxed">Como a comunidade avaliou o 4.7 (antecessor) e o que esperar do 4.8 com base no histórico recente.</p>
       <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
-        <h3 class="text-lg font-semibold text-red-400 mb-4 flex items-center"><span class="mr-2">📉</span> Claude 4.7 — recepção morna</h3>
-        <p class="text-neutral-300 mb-3">No r/Anthropic e fóruns técnicos, o 4.7 foi recebido com frustração: <strong>~85% dos relatos indicaram regressão</strong> em relação ao Sonnet 3.7 ou Opus 4 em tarefas de raciocínio e codificação de médio porte.</p>
+        <h3 class="text-lg font-semibold text-red-400 mb-4 flex items-center"><span class="mr-2">📉</span> Claude 4.7 — recepçêo morna</h3>
+        <p class="text-neutral-300 mb-3">No r/Anthropic e fóruns técnicos, o 4.7 foi recebido com frustraçêo: <strong>~85% dos relatos indicaram regressêo</strong> em relaçêo ao Sonnet 3.7 ou Opus 4 em tarefas de raciocínio e codificaçêo de médio porte.</p>
         <ul class="space-y-2 text-neutral-300 text-sm">
           <li class="flex items-start space-x-2"><span class="text-red-400 mt-1">•</span><span>Reclamações frequentes de respostas mais curtas e menos detalhadas.</span></li>
-          <li class="flex items-start space-x-2"><span class="text-red-400 mt-1">•</span><span>Percepção de que o modelo era mais "cuidadoso demais" (overcautious) em código.</span></li>
+          <li class="flex items-start space-x-2"><span class="text-red-400 mt-1">•</span><span>Percepçêo de que o modelo era mais "cuidadoso demais" (overcautious) em código.</span></li>
           <li class="flex items-start space-x-2"><span class="text-red-400 mt-1">•</span><span>Alguns usuários reverteram para versões anteriores.</span></li>
         </ul>
       </div>
       <div class="bg-purple-900/20 rounded-xl border border-purple-500/30 p-6">
         <h3 class="text-lg font-semibold text-purple-400 mb-4 flex items-center"><span class="mr-2">📈</span> Claude 4.8 — melhoria modesta mas tangível</h3>
-        <p class="text-neutral-300 mb-3">O 4.8 foi descrito por early adopters como <strong>"melhoria modesta porém tangível"</strong> — especialmente em codificação de longo horizonte e consistência de saída.</p>
+        <p class="text-neutral-300 mb-3">O 4.8 foi descrito por early adopters como <strong>"melhoria modesta porém tangível"</strong> — especialmente em codificaçêo de longo horizonte e consistência de saída.</p>
         <ul class="space-y-2 text-neutral-300 text-sm">
-          <li class="flex items-start space-x-2"><span class="text-purple-400 mt-1">•</span><span>Menos queixas de regressão comparado ao 4.7.</span></li>
+          <li class="flex items-start space-x-2"><span class="text-purple-400 mt-1">•</span><span>Menos queixas de regressêo comparado ao 4.7.</span></li>
           <li class="flex items-start space-x-2"><span class="text-purple-400 mt-1">•</span><span>Ganhos perceptíveis em projetos de múltiplos arquivos.</span></li>
           <li class="flex items-start space-x-2"><span class="text-purple-400 mt-1">•</span><span>Fast mode bem recebido para fluxos de alto volume.</span></li>
         </ul>
@@ -210,36 +210,36 @@ message = client.messages.create(
       <div class="flex items-center space-x-4 mb-6"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">5</span><h2 class="text-2xl font-bold">⚠️ Ressalvas gerais</h2></div>
       <p class="text-neutral-300 mb-6 leading-relaxed">Antes de confiar nos benchmarks para decisões de infraestrutura, considere o contexto por trás dos números.</p>
       <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
-        <h3 class="text-lg font-semibold text-red-400 mb-4 flex items-center"><span class="mr-2">⚠️</span> Benchmarks não auditados independentemente</h3>
+        <h3 class="text-lg font-semibold text-red-400 mb-4 flex items-center"><span class="mr-2">⚠️</span> Benchmarks nêo auditados independentemente</h3>
         <ul class="space-y-3 text-neutral-300">
-          <li class="flex items-start space-x-2"><span class="text-red-400 mt-1">•</span><span><strong>Auto-reportados:</strong> os números de performance são publicados pela Anthropic. Não há auditoria independente em escala pública até a data deste curso.</span></li>
-          <li class="flex items-start space-x-2"><span class="text-red-400 mt-1">•</span><span><strong>Condições controladas:</strong> benchmarks padrão (HumanEval, MMLU, SWE-bench) são avaliados com prompts optimizados para o modelo — pode não refletir prompts de produção reais.</span></li>
+          <li class="flex items-start space-x-2"><span class="text-red-400 mt-1">•</span><span><strong>Auto-reportados:</strong> os números de performance sêo publicados pela Anthropic. Nêo há auditoria independente em escala pública até a data deste curso.</span></li>
+          <li class="flex items-start space-x-2"><span class="text-red-400 mt-1">•</span><span><strong>Condições controladas:</strong> benchmarks padrêo (HumanEval, MMLU, SWE-bench) sêo avaliados com prompts optimizados para o modelo — pode nêo refletir prompts de produçêo reais.</span></li>
           <li class="flex items-start space-x-2"><span class="text-red-400 mt-1">•</span><span><strong>Cherry-picking de métricas:</strong> fornecedores de LLM tendem a destacar benchmarks onde se saem melhor. Avalie no seu domínio específico.</span></li>
         </ul>
       </div>
       <div class="bg-primary/10 rounded-xl border border-primary/30 p-6">
-        <h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">💡</span> Recomendação prática</h3>
-        <p class="text-neutral-300">Use os benchmarks da Anthropic como <em>hipótese inicial</em>. Confirme com seus próprios evals antes de mudar SLAs, remover revisão humana ou comprometer-se com o modelo em contratos de longo prazo.</p>
+        <h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">💡</span> Recomendaçêo prática</h3>
+        <p class="text-neutral-300">Use os benchmarks da Anthropic como <em>hipótese inicial</em>. Confirme com seus próprios evals antes de mudar SLAs, remover revisêo humana ou comprometer-se com o modelo em contratos de longo prazo.</p>
       </div>
     </section>
 
     <section id="topico-6" class="mb-16">
-      <div class="flex items-center space-x-4 mb-6"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">6</span><h2 class="text-2xl font-bold">Checklist de migração</h2></div>
-      <p class="text-neutral-300 mb-6 leading-relaxed">Uma sequência segura para migrar do 4.7 para o 4.8 sem surpresas em produção.</p>
+      <div class="flex items-center space-x-4 mb-6"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">6</span><h2 class="text-2xl font-bold">Checklist de migraçêo</h2></div>
+      <p class="text-neutral-300 mb-6 leading-relaxed">Uma sequência segura para migrar do 4.7 para o 4.8 sem surpresas em produçêo.</p>
       <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
         <div class="space-y-4">
           <div class="flex items-start space-x-4">
             <span class="flex items-center justify-center w-8 h-8 rounded-full bg-purple-500/20 text-purple-400 font-bold text-sm flex-shrink-0">1</span>
             <div>
               <p class="font-semibold text-white">Troque o model ID em ambiente de staging</p>
-              <p class="text-neutral-400 text-sm mt-1"><code>claude-opus-4-7</code> → <code>claude-opus-4-8</code> — nunca direto em produção.</p>
+              <p class="text-neutral-400 text-sm mt-1"><code>claude-opus-4-7</code> → <code>claude-opus-4-8</code> — nunca direto em produçêo.</p>
             </div>
           </div>
           <div class="flex items-start space-x-4">
             <span class="flex items-center justify-center w-8 h-8 rounded-full bg-purple-500/20 text-purple-400 font-bold text-sm flex-shrink-0">2</span>
             <div>
               <p class="font-semibold text-white">Execute sua suite de evals completa</p>
-              <p class="text-neutral-400 text-sm mt-1">Se não tiver evals, agora é a hora de criá-los — pelo menos 50 casos reais do seu domínio.</p>
+              <p class="text-neutral-400 text-sm mt-1">Se nêo tiver evals, agora é a hora de criá-los — pelo menos 50 casos reais do seu domínio.</p>
             </div>
           </div>
           <div class="flex items-start space-x-4">
@@ -253,7 +253,7 @@ message = client.messages.create(
             <span class="flex items-center justify-center w-8 h-8 rounded-full bg-purple-500/20 text-purple-400 font-bold text-sm flex-shrink-0">4</span>
             <div>
               <p class="font-semibold text-white">Remova headers beta desnecessários</p>
-              <p class="text-neutral-400 text-sm mt-1">System inline não precisa de header beta — limpe o código de cliente HTTP.</p>
+              <p class="text-neutral-400 text-sm mt-1">System inline nêo precisa de header beta — limpe o código de cliente HTTP.</p>
             </div>
           </div>
           <div class="flex items-start space-x-4">
@@ -266,8 +266,8 @@ message = client.messages.create(
           <div class="flex items-start space-x-4">
             <span class="flex items-center justify-center w-8 h-8 rounded-full bg-purple-500/20 text-purple-400 font-bold text-sm flex-shrink-0">6</span>
             <div>
-              <p class="font-semibold text-white">Rollout completo + documentação</p>
-              <p class="text-neutral-400 text-sm mt-1">Atualize runbooks, dashboards e alertas com o novo model ID. Registre a data da migração.</p>
+              <p class="font-semibold text-white">Rollout completo + documentaçêo</p>
+              <p class="text-neutral-400 text-sm mt-1">Atualize runbooks, dashboards e alertas com o novo model ID. Registre a data da migraçêo.</p>
             </div>
           </div>
         </div>
@@ -280,8 +280,8 @@ message = client.messages.create(
         <div class="space-y-4 mb-8">
           <div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">✓</span><div><strong class="text-white">Model ID</strong><span class="text-neutral-400"> — <code>claude-opus-4-8</code>, troca direta sem breaking changes.</span></div></div>
           <div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">✓</span><div><strong class="text-white">System inline</strong><span class="text-neutral-400"> — sem header beta, suportado nativamente na API.</span></div></div>
-          <div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">✓</span><div><strong class="text-white">Comunidade</strong><span class="text-neutral-400"> — 4.7 foi morno (~85% regressão); 4.8 recebido como "melhoria tangível".</span></div></div>
-          <div class="flex items-start space-x-3"><span class="text-red-400 mt-1">⚠</span><div><strong class="text-white">Benchmarks</strong><span class="text-neutral-400"> — auto-reportados, não auditados independentemente. Valide no seu domínio.</span></div></div>
+          <div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">✓</span><div><strong class="text-white">Comunidade</strong><span class="text-neutral-400"> — 4.7 foi morno (~85% regressêo); 4.8 recebido como "melhoria tangível".</span></div></div>
+          <div class="flex items-start space-x-3"><span class="text-red-400 mt-1">⚠</span><div><strong class="text-white">Benchmarks</strong><span class="text-neutral-400"> — auto-reportados, nêo auditados independentemente. Valide no seu domínio.</span></div></div>
           <div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">✓</span><div><strong class="text-white">Checklist</strong><span class="text-neutral-400"> — staging → evals → canário → rollout completo.</span></div></div>
         </div>
         <div class="bg-dark-800/50 rounded-lg p-4 mb-8"><h3 class="font-semibold text-purple-400 mb-2">Próximo Módulo:</h3><p class="text-neutral-300">3.6 — Exercícios da Trilha 3</p></div>

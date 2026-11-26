@@ -103,10 +103,10 @@
         <h2 class="text-2xl font-bold">🏷️ Preço regular — igual ao 4.7 e 4.6</h2>
       </div>
       <p class="text-neutral-300 mb-6 leading-relaxed">
-        A Anthropic manteve o preço de lista inalterado na transição do 4.7 para o 4.8: <strong class="text-blue-400">US$5/M tokens de entrada</strong> e <strong class="text-blue-400">US$25/M tokens de saída</strong>. Você recebe mais capacidade pelo mesmo preço.
+        A Anthropic manteve o preço de lista inalterado na transiçêo do 4.7 para o 4.8: <strong class="text-blue-400">US$5/M tokens de entrada</strong> e <strong class="text-blue-400">US$25/M tokens de saída</strong>. Você recebe mais capacidade pelo mesmo preço.
       </p>
       <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
-        <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center"><span class="mr-2">💵</span> Tabela de preço regular (por milhão de tokens)</h3>
+        <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center"><span class="mr-2">💵</span> Tabela de preço regular (por milhêo de tokens)</h3>
         <div class="overflow-x-auto">
           <table class="w-full text-sm text-neutral-300">
             <thead><tr class="border-b border-dark-600 text-left">
@@ -140,7 +140,7 @@
       </div>
       <div class="bg-primary/10 rounded-xl border border-primary/30 p-6">
         <h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">💡</span> O que isso significa</h3>
-        <p class="text-neutral-300">Se você já usa 4.7 ou 4.6, a migração para 4.8 é custo-neutro. Você só precisa atualizar o <code>model_id</code> na sua chamada de API.</p>
+        <p class="text-neutral-300">Se você já usa 4.7 ou 4.6, a migraçêo para 4.8 é custo-neutro. Você só precisa atualizar o <code>model_id</code> na sua chamada de API.</p>
       </div>
     </section>
 
@@ -154,11 +154,11 @@
         O <strong class="text-blue-400">prompt caching</strong> armazena prefixos de contexto no servidor. Nas chamadas subsequentes, você paga apenas o preço de hit de cache, que é 10× menor que a entrada regular.
       </p>
       <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
-        <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center"><span class="mr-2">🗄️</span> Preços de cache (por milhão de tokens)</h3>
+        <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center"><span class="mr-2">🗄️</span> Preços de cache (por milhêo de tokens)</h3>
         <div class="overflow-x-auto">
           <table class="w-full text-sm text-neutral-300">
             <thead><tr class="border-b border-dark-600 text-left">
-              <th class="py-2 pr-6 text-blue-400 font-semibold">Operação</th>
+              <th class="py-2 pr-6 text-blue-400 font-semibold">Operaçêo</th>
               <th class="py-2 pr-4 text-blue-400 font-semibold">Preço / M tokens</th>
               <th class="py-2 text-blue-400 font-semibold">Detalhe</th>
             </tr></thead>
@@ -166,12 +166,12 @@
               <tr class="hover:bg-dark-700/40">
                 <td class="py-2 pr-6 font-medium">Cache write (TTL 5 min)</td>
                 <td class="py-2 pr-4 text-blue-400 font-bold">US$6,25</td>
-                <td class="py-2 text-neutral-400">Gravação com TTL curto</td>
+                <td class="py-2 text-neutral-400">Gravaçêo com TTL curto</td>
               </tr>
               <tr class="hover:bg-dark-700/40">
                 <td class="py-2 pr-6 font-medium">Cache write (TTL 1 hora)</td>
                 <td class="py-2 pr-4 text-blue-400 font-bold">US$10</td>
-                <td class="py-2 text-neutral-400">Gravação com TTL longo</td>
+                <td class="py-2 text-neutral-400">Gravaçêo com TTL longo</td>
               </tr>
               <tr class="hover:bg-dark-700/40">
                 <td class="py-2 pr-6 font-medium">Cache hit (leitura)</td>
@@ -187,12 +187,12 @@
           <h4 class="font-bold text-blue-400 mb-4">✓ Quando usar cache</h4>
           <ul class="space-y-3 text-neutral-300 text-sm">
             <li class="flex items-start space-x-2"><span class="text-blue-400">✓</span><span>System prompt longo e repetitivo</span></li>
-            <li class="flex items-start space-x-2"><span class="text-blue-400">✓</span><span>Contexto de repositório que não muda</span></li>
+            <li class="flex items-start space-x-2"><span class="text-blue-400">✓</span><span>Contexto de repositório que nêo muda</span></li>
             <li class="flex items-start space-x-2"><span class="text-blue-400">✓</span><span>&gt;10 chamadas/dia com mesmo prefixo</span></li>
           </ul>
         </div>
         <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-          <h4 class="font-bold text-red-400 mb-4">✗ Não vale o cache quando</h4>
+          <h4 class="font-bold text-red-400 mb-4">✗ Nêo vale o cache quando</h4>
           <ul class="space-y-3 text-neutral-300 text-sm">
             <li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Contexto muda a cada chamada</span></li>
             <li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Volume baixo (menos de 5 hits por write)</span></li>
@@ -216,13 +216,13 @@
           <div class="flex-shrink-0 w-12 h-12 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">1</span></div>
           <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
             <h4 class="font-semibold text-white mb-2">Quando usar Batch</h4>
-            <p class="text-neutral-300 text-sm">Processamentos que não precisam de resposta imediata: geração de relatórios nocturnos, indexação de documentos, análise de logs, treinamento de datasets.</p>
+            <p class="text-neutral-300 text-sm">Processamentos que nêo precisam de resposta imediata: geraçêo de relatórios nocturnos, indexaçêo de documentos, análise de logs, treinamento de datasets.</p>
           </div>
         </div>
         <div class="flex items-start space-x-4">
           <div class="flex-shrink-0 w-12 h-12 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">2</span></div>
           <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
-            <h4 class="font-semibold text-white mb-2">Combinação com cache</h4>
+            <h4 class="font-semibold text-white mb-2">Combinaçêo com cache</h4>
             <p class="text-neutral-300 text-sm">Batch + cache simultâneos se acumulam: você pode economizar até ~70% num workload com contexto repetitivo processado em lote.</p>
           </div>
         </div>
@@ -230,7 +230,7 @@
           <div class="flex-shrink-0 w-12 h-12 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">3</span></div>
           <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
             <h4 class="font-semibold text-white mb-2">SLA e garantias</h4>
-            <p class="text-neutral-300 text-sm">O SLA é de processamento em até 24 horas. Para uso em produção com latência crítica, prefira o modo síncrono regular.</p>
+            <p class="text-neutral-300 text-sm">O SLA é de processamento em até 24 horas. Para uso em produçêo com latência crítica, prefira o modo síncrono regular.</p>
           </div>
         </div>
       </div>
@@ -290,7 +290,7 @@
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">5</span>
         <h2 class="text-2xl font-bold">📊 Tabela completa — 4.8 vs 4.7 vs 4.6</h2>
       </div>
-      <p class="text-neutral-300 mb-6 leading-relaxed">Visão unificada de todos os preços para facilitar decisões de migração e comparação cross-geração.</p>
+      <p class="text-neutral-300 mb-6 leading-relaxed">Visêo unificada de todos os preços para facilitar decisões de migraçêo e comparaçêo cross-geraçêo.</p>
       <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
         <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center"><span class="mr-2">💹</span> Comparativo completo de preços (US$ / M tokens)</h3>
         <div class="overflow-x-auto">
@@ -344,7 +344,7 @@
             </tbody>
           </table>
         </div>
-        <p class="text-xs text-neutral-500 mt-3">Preços em dólares americanos por milhão de tokens. Fonte: Anthropic pricing page, maio 2026.</p>
+        <p class="text-xs text-neutral-500 mt-3">Preços em dólares americanos por milhêo de tokens. Fonte: Anthropic pricing page, maio 2026.</p>
       </div>
     </section>
 
@@ -354,7 +354,7 @@
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">6</span>
         <h2 class="text-2xl font-bold">🧮 Como orçar seu uso</h2>
       </div>
-      <p class="text-neutral-300 mb-6 leading-relaxed">Saber calcular o custo antes de produção evita surpresas. A fórmula é simples: tokens × preço por modo.</p>
+      <p class="text-neutral-300 mb-6 leading-relaxed">Saber calcular o custo antes de produçêo evita surpresas. A fórmula é simples: tokens × preço por modo.</p>
       <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
         <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center"><span class="mr-2">🔢</span> Exemplo de orçamento</h3>
         <div class="space-y-4 text-neutral-300 text-sm">
@@ -389,8 +389,8 @@
         <div class="bg-primary/10 rounded-xl border border-primary/30 p-6">
           <h4 class="font-bold text-primary mb-3">💡 Regra dos três passos</h4>
           <ul class="space-y-2 text-neutral-300 text-sm">
-            <li class="flex items-start space-x-2"><span class="text-primary">1</span><span>Meça tokens reais num dia de produção</span></li>
-            <li class="flex items-start space-x-2"><span class="text-primary">2</span><span>Calcule sem otimização (linha de base)</span></li>
+            <li class="flex items-start space-x-2"><span class="text-primary">1</span><span>Meça tokens reais num dia de produçêo</span></li>
+            <li class="flex items-start space-x-2"><span class="text-primary">2</span><span>Calcule sem otimizaçêo (linha de base)</span></li>
             <li class="flex items-start space-x-2"><span class="text-primary">3</span><span>Aplique cache + batch progressivamente</span></li>
           </ul>
         </div>

@@ -1,8 +1,8 @@
 ï»¿# Claude Opus 4.8 ê¢â¬â RelatêÂ³rio de LanêÂ§amento
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -45,6 +45,6 @@ Pesquisa multi-fonte com verificaêÂ§êÂ£o adversarial: 5 êÂ¢ngulos
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>

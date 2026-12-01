@@ -1,13 +1,14 @@
 <!DOCTYPE html>
 <html lang="pt-BR" class="dark">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Módulo 4.4 · Largura × profundidade | Opus 4.8</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = { darkMode: 'class', theme: { extend: { colors: {
-      primary: '#FACC15', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }
+      primary: '#6C67BD', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }
   </script>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
@@ -24,12 +25,12 @@
     html:not(.dark) .text-neutral-500 { color: #9ca3af; }
     html:not(.dark) .border-dark-600 { border-color: #d1d5db; }
     html:not(.dark) .border-dark-700 { border-color: #e5e7eb; }
-    html:not(.dark) .text-amber-400 { color: #92400e; }
+    html:not(.dark) .text-amber-400 { color: #6C67BD; }
     html:not(.dark) .bg-amber-500\/20 { background-color: rgba(217,119,6,0.14); }
     html:not(.dark) .bg-amber-500\/10 { background-color: rgba(217,119,6,0.09); }
     html:not(.dark) .bg-amber-900\/20 { background-color: rgba(217,119,6,0.09); }
     html:not(.dark) .border-amber-500\/30 { border-color: rgba(217,119,6,0.28); }
-    html:not(.dark) .hover\:text-amber-400:hover { color: #92400e; }
+    html:not(.dark) .hover\:text-amber-400:hover { color: #6C67BD; }
     html:not(.dark) .hover\:bg-emerald-500\/10:hover { background-color: rgba(5,150,105,0.08); }
     html:not(.dark) .hover\:text-emerald-400:hover { color: #059669; }
     html:not(.dark) .hover\:bg-blue-500\/10:hover { background-color: rgba(37,99,235,0.08); }
@@ -46,13 +47,13 @@
     html:not(.dark) .bg-emerald-900\/20 { background-color: rgba(5,150,105,0.08); }
     html:not(.dark) .border-emerald-500\/30 { border-color: rgba(5,150,105,0.25); }
     html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; }
-    html:not(.dark) .text-primary { color: #a16207; }
+    html:not(.dark) .text-primary { color: #6C67BD; }
     html:not(.dark) .bg-primary\/10 { background-color: rgba(161,98,7,0.08); }
     html:not(.dark) .border-primary\/30 { border-color: rgba(161,98,7,0.25); }
-    html:not(.dark) .text-sky-400 { color: #0369a1; }
-    html:not(.dark) .text-yellow-400 { color: #a16207; }
-    html:not(.dark) .hover\:text-sky-300:hover { color: #0284c7; }
-    html:not(.dark) .hover\:text-yellow-300:hover { color: #854d0e; }
+    html:not(.dark) .text-sky-400 { color: #697B93; }
+    html:not(.dark) .text-yellow-400 { color: #6C67BD; }
+    html:not(.dark) .hover\:text-sky-300:hover { color: #697B93; }
+    html:not(.dark) .hover\:text-yellow-300:hover { color: #6C67BD; }
     html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255,255,255,0.95); }
     .dark .border-dark-600 { border-color: #374151; }
     .dark .divide-dark-600 > :not([hidden]) ~ :not([hidden]) { border-color: #374151; }
@@ -111,21 +112,21 @@
       <div class="rounded-2xl border border-dark-600 bg-dark-900/40 p-4 mb-6 overflow-hidden">
         <svg viewBox="0 0 1000 360" class="w-full h-auto" role="img" aria-label="/goal é profundidade: um agente em vários turnos até done=true. Workflow é largura: muitos agentes em paralelo para um resultado.">
           <defs>
-            <marker id="m4-ab" markerWidth="9" markerHeight="9" refX="6.5" refY="4.5" orient="auto"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#38bdf8"/></marker>
+            <marker id="m4-ab" markerWidth="9" markerHeight="9" refX="6.5" refY="4.5" orient="auto"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#697B93"/></marker>
             <marker id="m4-ag" markerWidth="9" markerHeight="9" refX="6.5" refY="4.5" orient="auto"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#34d399"/></marker>
             <filter id="m4-glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="2.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
           </defs>
           <line x1="500" y1="40" x2="500" y2="340" stroke="#374151" stroke-width="1.5" stroke-dasharray="6 7"/>
-          <text x="250" y="34" text-anchor="middle" fill="#38bdf8" font-family="Inter,sans-serif" font-weight="700" font-size="18">/goal — PROFUNDIDADE</text>
+          <text x="250" y="34" text-anchor="middle" fill="#697B93" font-family="Inter,sans-serif" font-weight="700" font-size="18">/goal — PROFUNDIDADE</text>
           <text x="750" y="34" text-anchor="middle" fill="#34d399" font-family="Inter,sans-serif" font-weight="700" font-size="18">Workflow — LARGURA</text>
           <!-- goal: vertical chain -->
           <g font-family="Inter,sans-serif">
-            <rect x="170" y="58" width="160" height="40" rx="10" fill="#0e1b26" stroke="#38bdf8" stroke-width="2.4"/><text x="250" y="83" text-anchor="middle" fill="#9ad6ff" font-weight="700" font-size="13">1 agente</text>
-            <rect x="180" y="128" width="140" height="34" rx="9" fill="#0e1b26" stroke="#38bdf8" stroke-width="1.8"/><text x="250" y="150" text-anchor="middle" fill="#bfe6ff" font-size="12.5">Turno 1</text>
-            <rect x="180" y="188" width="140" height="34" rx="9" fill="#0e1b26" stroke="#38bdf8" stroke-width="1.8"/><text x="250" y="210" text-anchor="middle" fill="#bfe6ff" font-size="12.5">Turno 2</text>
-            <rect x="180" y="248" width="140" height="34" rx="9" fill="#0e1b26" stroke="#38bdf8" stroke-width="1.8"/><text x="250" y="270" text-anchor="middle" fill="#bfe6ff" font-size="12.5">Turno 3</text>
+            <rect x="170" y="58" width="160" height="40" rx="10" fill="#0e1b26" stroke="#697B93" stroke-width="2.4"/><text x="250" y="83" text-anchor="middle" fill="#9ad6ff" font-weight="700" font-size="13">1 agente</text>
+            <rect x="180" y="128" width="140" height="34" rx="9" fill="#0e1b26" stroke="#697B93" stroke-width="1.8"/><text x="250" y="150" text-anchor="middle" fill="#bfe6ff" font-size="12.5">Turno 1</text>
+            <rect x="180" y="188" width="140" height="34" rx="9" fill="#0e1b26" stroke="#697B93" stroke-width="1.8"/><text x="250" y="210" text-anchor="middle" fill="#bfe6ff" font-size="12.5">Turno 2</text>
+            <rect x="180" y="248" width="140" height="34" rx="9" fill="#0e1b26" stroke="#697B93" stroke-width="1.8"/><text x="250" y="270" text-anchor="middle" fill="#bfe6ff" font-size="12.5">Turno 3</text>
             <g filter="url(#m4-glow)"><rect x="165" y="304" width="170" height="40" rx="10" fill="#0e2018" stroke="#34d399" stroke-width="2.6"/></g><text x="250" y="329" text-anchor="middle" fill="#6ee7b7" font-weight="700" font-size="13">Done = TRUE</text>
-            <g fill="none" stroke="#38bdf8" stroke-width="2.2"><path d="M250,98 L250,126" marker-end="url(#m4-ab)"/><path d="M250,162 L250,186" marker-end="url(#m4-ab)"/><path d="M250,222 L250,246" marker-end="url(#m4-ab)"/></g>
+            <g fill="none" stroke="#697B93" stroke-width="2.2"><path d="M250,98 L250,126" marker-end="url(#m4-ab)"/><path d="M250,162 L250,186" marker-end="url(#m4-ab)"/><path d="M250,222 L250,246" marker-end="url(#m4-ab)"/></g>
             <path d="M250,282 L250,302" fill="none" stroke="#34d399" stroke-width="2.2" marker-end="url(#m4-ag)"/>
           </g>
           <!-- workflow: fan width -->
@@ -140,8 +141,8 @@
             <g fill="none" stroke="#34d399" stroke-width="2" opacity="0.7">
               <path d="M740,98 L640,158" marker-end="url(#m4-ag)"/><path d="M748,98 L720,158" marker-end="url(#m4-ag)"/><path d="M758,98 L805,158" marker-end="url(#m4-ag)"/><path d="M766,98 L880,158" marker-end="url(#m4-ag)"/>
             </g>
-            <g filter="url(#m4-glow)"><rect x="665" y="300" width="170" height="40" rx="10" fill="#0e1b26" stroke="#38bdf8" stroke-width="2.6"/></g><text x="750" y="325" text-anchor="middle" fill="#9ad6ff" font-weight="700" font-size="13">1 resultado</text>
-            <g fill="none" stroke="#38bdf8" stroke-width="2" opacity="0.7">
+            <g filter="url(#m4-glow)"><rect x="665" y="300" width="170" height="40" rx="10" fill="#0e1b26" stroke="#697B93" stroke-width="2.6"/></g><text x="750" y="325" text-anchor="middle" fill="#9ad6ff" font-weight="700" font-size="13">1 resultado</text>
+            <g fill="none" stroke="#697B93" stroke-width="2" opacity="0.7">
               <path d="M637,192 L735,298" marker-end="url(#m4-ab)"/><path d="M721,192 L748,298" marker-end="url(#m4-ab)"/><path d="M805,192 L765,298" marker-end="url(#m4-ab)"/><path d="M882,192 L775,298" marker-end="url(#m4-ab)"/>
             </g>
           </g>
@@ -174,11 +175,11 @@
       <div class="rounded-2xl border border-dark-600 bg-dark-900/40 p-4 mb-6 overflow-hidden">
         <svg viewBox="0 0 1000 300" class="w-full h-auto" role="img" aria-label="Sua pergunta vira várias buscas paralelas que convergem num relatório citado">
           <defs>
-            <marker id="m4d-ab" markerWidth="9" markerHeight="9" refX="6.5" refY="4.5" orient="auto"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#38bdf8"/></marker>
+            <marker id="m4d-ab" markerWidth="9" markerHeight="9" refX="6.5" refY="4.5" orient="auto"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#697B93"/></marker>
             <marker id="m4d-ag" markerWidth="9" markerHeight="9" refX="6.5" refY="4.5" orient="auto"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#34d399"/></marker>
             <filter id="m4d-glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="2.6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
           </defs>
-          <g filter="url(#m4d-glow)"><rect x="40" y="113" width="160" height="74" rx="14" fill="#0e1b26" stroke="#38bdf8" stroke-width="2.6"/></g>
+          <g filter="url(#m4d-glow)"><rect x="40" y="113" width="160" height="74" rx="14" fill="#0e1b26" stroke="#697B93" stroke-width="2.6"/></g>
           <text x="120" y="146" text-anchor="middle" fill="#9ad6ff" font-family="Inter,sans-serif" font-weight="700" font-size="15">SUA</text>
           <text x="120" y="168" text-anchor="middle" fill="#bfe6ff" font-family="Inter,sans-serif" font-size="13">pergunta</text>
           <g font-family="Inter,sans-serif" font-size="12.5" fill="#86efac" text-anchor="middle" font-weight="600">
@@ -188,7 +189,7 @@
             <g class="wf-a"><rect x="445" y="194" width="130" height="40" rx="10" fill="#0e2018" stroke="#34d399" stroke-width="2"/><text x="510" y="219">busca</text></g>
             <g class="wf-a"><rect x="445" y="254" width="130" height="40" rx="10" fill="#0e2018" stroke="#34d399" stroke-width="2"/><text x="510" y="279">busca</text></g>
           </g>
-          <g fill="none" stroke="#38bdf8" stroke-width="2.2" opacity="0.65">
+          <g fill="none" stroke="#697B93" stroke-width="2.2" opacity="0.65">
             <path d="M200,140 C320,100 350,40 442,34" marker-end="url(#m4d-ab)"/>
             <path d="M200,145 C320,135 350,95 442,94" marker-end="url(#m4d-ab)"/>
             <path d="M200,150 L442,154" marker-end="url(#m4d-ab)"/>
@@ -202,8 +203,8 @@
             <path d="M575,214 C680,198 710,180 812,162" marker-end="url(#m4d-ag)"/>
             <path d="M575,274 C690,244 710,198 812,168" marker-end="url(#m4d-ag)"/>
           </g>
-          <g filter="url(#m4d-glow)"><rect x="812" y="113" width="160" height="74" rx="14" fill="#1f1604" stroke="#fbbf24" stroke-width="2.6"/></g>
-          <text x="892" y="146" text-anchor="middle" fill="#fbbf24" font-family="Inter,sans-serif" font-weight="700" font-size="15">relatório</text>
+          <g filter="url(#m4d-glow)"><rect x="812" y="113" width="160" height="74" rx="14" fill="#1f1604" stroke="#AA85B1" stroke-width="2.6"/></g>
+          <text x="892" y="146" text-anchor="middle" fill="#AA85B1" font-family="Inter,sans-serif" font-weight="700" font-size="15">relatório</text>
           <text x="892" y="168" text-anchor="middle" fill="#fcd9a0" font-family="Inter,sans-serif" font-size="13">com fontes</text>
         </svg>
       </div>

@@ -1,13 +1,14 @@
 <!DOCTYPE html>
 <html lang="pt-BR" class="dark">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Módulo 4.5 · Custo, operaçêo e UltraCode | Opus 4.8</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = { darkMode: 'class', theme: { extend: { colors: {
-      primary: '#FACC15', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }
+      primary: '#6C67BD', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }
   </script>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
@@ -24,12 +25,12 @@
     html:not(.dark) .text-neutral-500 { color: #9ca3af; }
     html:not(.dark) .border-dark-600 { border-color: #d1d5db; }
     html:not(.dark) .border-dark-700 { border-color: #e5e7eb; }
-    html:not(.dark) .text-amber-400 { color: #92400e; }
+    html:not(.dark) .text-amber-400 { color: #6C67BD; }
     html:not(.dark) .bg-amber-500\/20 { background-color: rgba(217,119,6,0.14); }
     html:not(.dark) .bg-amber-500\/10 { background-color: rgba(217,119,6,0.09); }
     html:not(.dark) .bg-amber-900\/20 { background-color: rgba(217,119,6,0.09); }
     html:not(.dark) .border-amber-500\/30 { border-color: rgba(217,119,6,0.28); }
-    html:not(.dark) .hover\:text-amber-400:hover { color: #92400e; }
+    html:not(.dark) .hover\:text-amber-400:hover { color: #6C67BD; }
     html:not(.dark) .hover\:bg-emerald-500\/10:hover { background-color: rgba(5,150,105,0.08); }
     html:not(.dark) .hover\:text-emerald-400:hover { color: #059669; }
     html:not(.dark) .hover\:bg-blue-500\/10:hover { background-color: rgba(37,99,235,0.08); }
@@ -49,13 +50,13 @@
     html:not(.dark) .bg-emerald-900\/20 { background-color: rgba(5,150,105,0.08); }
     html:not(.dark) .border-emerald-500\/30 { border-color: rgba(5,150,105,0.25); }
     html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; }
-    html:not(.dark) .text-primary { color: #a16207; }
+    html:not(.dark) .text-primary { color: #6C67BD; }
     html:not(.dark) .bg-primary\/10 { background-color: rgba(161,98,7,0.08); }
     html:not(.dark) .border-primary\/30 { border-color: rgba(161,98,7,0.25); }
-    html:not(.dark) .text-sky-400 { color: #0369a1; }
-    html:not(.dark) .text-yellow-400 { color: #a16207; }
-    html:not(.dark) .hover\:text-sky-300:hover { color: #0284c7; }
-    html:not(.dark) .hover\:text-yellow-300:hover { color: #854d0e; }
+    html:not(.dark) .text-sky-400 { color: #697B93; }
+    html:not(.dark) .text-yellow-400 { color: #6C67BD; }
+    html:not(.dark) .hover\:text-sky-300:hover { color: #697B93; }
+    html:not(.dark) .hover\:text-yellow-300:hover { color: #6C67BD; }
     html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255,255,255,0.95); }
     .dark .border-dark-600 { border-color: #374151; }
     .dark .divide-dark-600 > :not([hidden]) ~ :not([hidden]) { border-color: #374151; }
@@ -183,10 +184,10 @@
         <svg viewBox="0 0 1000 150" class="w-full h-auto" role="img" aria-label="X-High mais workflows ligados é igual a UltraCode">
           <defs><filter id="m5-glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="2.6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
           <g font-family="Inter,sans-serif" font-weight="700">
-            <rect x="40" y="48" width="220" height="56" rx="13" fill="#0e1b26" stroke="#38bdf8" stroke-width="2.4"/><text x="150" y="82" text-anchor="middle" fill="#9ad6ff" font-size="16">Raciocínio X-High</text>
-            <text x="300" y="84" text-anchor="middle" fill="#fbbf24" font-size="30">+</text>
+            <rect x="40" y="48" width="220" height="56" rx="13" fill="#0e1b26" stroke="#697B93" stroke-width="2.4"/><text x="150" y="82" text-anchor="middle" fill="#9ad6ff" font-size="16">Raciocínio X-High</text>
+            <text x="300" y="84" text-anchor="middle" fill="#AA85B1" font-size="30">+</text>
             <rect x="340" y="48" width="240" height="56" rx="13" fill="#0e2018" stroke="#34d399" stroke-width="2.4"/><text x="460" y="82" text-anchor="middle" fill="#6ee7b7" font-size="16">Workflows no automático</text>
-            <text x="620" y="84" text-anchor="middle" fill="#fbbf24" font-size="30">=</text>
+            <text x="620" y="84" text-anchor="middle" fill="#AA85B1" font-size="30">=</text>
             <g filter="url(#m5-glow)"><rect x="660" y="42" width="300" height="68" rx="15" fill="#221a33" stroke="#b197fc" stroke-width="3"/></g><text x="810" y="86" text-anchor="middle" fill="#c4b5fd" font-size="22">UltraCode</text>
           </g>
         </svg>

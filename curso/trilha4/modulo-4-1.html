@@ -1,13 +1,14 @@
 <!DOCTYPE html>
 <html lang="pt-BR" class="dark">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Módulo 4.1 · O que sêo Dynamic Workflows | Opus 4.8</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = { darkMode: 'class', theme: { extend: { colors: {
-      primary: '#FACC15', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }
+      primary: '#6C67BD', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }
   </script>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
@@ -24,13 +25,13 @@
     html:not(.dark) .text-neutral-500 { color: #9ca3af; }
     html:not(.dark) .border-dark-600 { border-color: #d1d5db; }
     html:not(.dark) .border-dark-700 { border-color: #e5e7eb; }
-    html:not(.dark) .text-amber-400 { color: #92400e; }
+    html:not(.dark) .text-amber-400 { color: #6C67BD; }
     html:not(.dark) .bg-amber-500\/20 { background-color: rgba(217,119,6,0.14); }
     html:not(.dark) .bg-amber-500\/10 { background-color: rgba(217,119,6,0.09); }
     html:not(.dark) .bg-amber-900\/20 { background-color: rgba(217,119,6,0.09); }
     html:not(.dark) .border-amber-500\/30 { border-color: rgba(217,119,6,0.28); }
     html:not(.dark) .hover\:bg-amber-500\/30:hover { background-color: rgba(217,119,6,0.2); }
-    html:not(.dark) .hover\:text-amber-400:hover { color: #92400e; }
+    html:not(.dark) .hover\:text-amber-400:hover { color: #6C67BD; }
     html:not(.dark) .hover\:bg-emerald-500\/10:hover { background-color: rgba(5,150,105,0.08); }
     html:not(.dark) .hover\:text-emerald-400:hover { color: #059669; }
     html:not(.dark) .hover\:bg-blue-500\/10:hover { background-color: rgba(37,99,235,0.08); }
@@ -47,13 +48,13 @@
     html:not(.dark) .bg-emerald-900\/20 { background-color: rgba(5,150,105,0.08); }
     html:not(.dark) .border-emerald-500\/30 { border-color: rgba(5,150,105,0.25); }
     html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; }
-    html:not(.dark) .text-primary { color: #a16207; }
+    html:not(.dark) .text-primary { color: #6C67BD; }
     html:not(.dark) .bg-primary\/10 { background-color: rgba(161,98,7,0.08); }
     html:not(.dark) .border-primary\/30 { border-color: rgba(161,98,7,0.25); }
-    html:not(.dark) .text-sky-400 { color: #0369a1; }
-    html:not(.dark) .text-yellow-400 { color: #a16207; }
-    html:not(.dark) .hover\:text-sky-300:hover { color: #0284c7; }
-    html:not(.dark) .hover\:text-yellow-300:hover { color: #854d0e; }
+    html:not(.dark) .text-sky-400 { color: #697B93; }
+    html:not(.dark) .text-yellow-400 { color: #6C67BD; }
+    html:not(.dark) .hover\:text-sky-300:hover { color: #697B93; }
+    html:not(.dark) .hover\:text-yellow-300:hover { color: #6C67BD; }
     html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255,255,255,0.95); }
     .dark .border-dark-600 { border-color: #374151; }
     .dark .divide-dark-600 > :not([hidden]) ~ :not([hidden]) { border-color: #374151; }
@@ -104,44 +105,44 @@
       <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-4 mb-8 overflow-hidden">
         <svg viewBox="0 0 1000 220" class="w-full h-auto" role="img" aria-label="Você descreve o objetivo; o Claude desenha o pipeline em código e dispara agentes em paralelo">
           <defs>
-            <linearGradient id="m1-amber" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbbf24"/><stop offset="1" stop-color="#f59e0b"/></linearGradient>
+            <linearGradient id="m1-amber" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#AA85B1"/><stop offset="1" stop-color="#6C67BD"/></linearGradient>
             <filter id="m1-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-            <pattern id="m1-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#f59e0b" opacity="0.12"/></pattern>
-            <marker id="m1-ah" markerWidth="9" markerHeight="9" refX="6.5" refY="4.5" orient="auto"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#fbbf24"/></marker>
-            <marker id="m1-ahc" markerWidth="9" markerHeight="9" refX="6.5" refY="4.5" orient="auto"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#38bdf8"/></marker>
+            <pattern id="m1-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#6C67BD" opacity="0.12"/></pattern>
+            <marker id="m1-ah" markerWidth="9" markerHeight="9" refX="6.5" refY="4.5" orient="auto"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#AA85B1"/></marker>
+            <marker id="m1-ahc" markerWidth="9" markerHeight="9" refX="6.5" refY="4.5" orient="auto"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#697B93"/></marker>
           </defs>
           <rect x="0" y="0" width="1000" height="220" fill="url(#m1-grid)"/>
           <!-- objetivo -->
           <g filter="url(#m1-glow)"><rect x="28" y="82" width="150" height="56" rx="13" fill="#1f1604" stroke="url(#m1-amber)" stroke-width="2.5"/></g>
-          <text x="103" y="106" text-anchor="middle" fill="#fbbf24" font-family="Inter,sans-serif" font-weight="700" font-size="16">Seu objetivo</text>
+          <text x="103" y="106" text-anchor="middle" fill="#AA85B1" font-family="Inter,sans-serif" font-weight="700" font-size="16">Seu objetivo</text>
           <text x="103" y="125" text-anchor="middle" fill="#fcd9a0" font-family="Inter,sans-serif" font-size="12">"audite isto"</text>
           <!-- script -->
-          <g fill="none" stroke="#fbbf24" stroke-width="2" opacity="0.7"><path d="M178,110 L252,110" marker-end="url(#m1-ah)"/></g>
-          <g filter="url(#m1-glow)"><rect x="256" y="82" width="150" height="56" rx="13" fill="#0e1b26" stroke="#38bdf8" stroke-width="2.5"/></g>
+          <g fill="none" stroke="#AA85B1" stroke-width="2" opacity="0.7"><path d="M178,110 L252,110" marker-end="url(#m1-ah)"/></g>
+          <g filter="url(#m1-glow)"><rect x="256" y="82" width="150" height="56" rx="13" fill="#0e1b26" stroke="#697B93" stroke-width="2.5"/></g>
           <text x="331" y="106" text-anchor="middle" fill="#9ad6ff" font-family="Inter,sans-serif" font-weight="700" font-size="15">plano = código</text>
           <text x="331" y="125" text-anchor="middle" fill="#bfe6ff" font-family="ui-monospace,monospace" font-size="12">workflow.js</text>
           <!-- fan out to agents -->
-          <g fill="none" stroke="#38bdf8" stroke-width="2" opacity="0.6">
+          <g fill="none" stroke="#697B93" stroke-width="2" opacity="0.6">
             <path d="M406,110 C470,110 480,48 556,48" marker-end="url(#m1-ahc)"/>
             <path d="M406,110 C470,110 480,89 556,89" marker-end="url(#m1-ahc)"/>
             <path d="M406,110 L556,130" marker-end="url(#m1-ahc)"/>
             <path d="M406,110 C470,110 480,171 556,171" marker-end="url(#m1-ahc)"/>
           </g>
           <g font-family="Inter,sans-serif" font-size="12.5" font-weight="600">
-            <g class="wf-agent"><rect x="556" y="32" width="120" height="30" rx="8" fill="#0e1b26" stroke="#38bdf8" stroke-width="1.8"/><text x="616" y="52" text-anchor="middle" fill="#bfe6ff">agente</text></g>
-            <g class="wf-agent"><rect x="556" y="74" width="120" height="30" rx="8" fill="#0e1b26" stroke="#38bdf8" stroke-width="1.8"/><text x="616" y="94" text-anchor="middle" fill="#bfe6ff">agente</text></g>
-            <g class="wf-agent"><rect x="556" y="116" width="120" height="30" rx="8" fill="#0e1b26" stroke="#38bdf8" stroke-width="1.8"/><text x="616" y="136" text-anchor="middle" fill="#bfe6ff">agente</text></g>
-            <g class="wf-agent"><rect x="556" y="158" width="120" height="30" rx="8" fill="#0e1b26" stroke="#38bdf8" stroke-width="1.8"/><text x="616" y="178" text-anchor="middle" fill="#bfe6ff">agente …</text></g>
+            <g class="wf-agent"><rect x="556" y="32" width="120" height="30" rx="8" fill="#0e1b26" stroke="#697B93" stroke-width="1.8"/><text x="616" y="52" text-anchor="middle" fill="#bfe6ff">agente</text></g>
+            <g class="wf-agent"><rect x="556" y="74" width="120" height="30" rx="8" fill="#0e1b26" stroke="#697B93" stroke-width="1.8"/><text x="616" y="94" text-anchor="middle" fill="#bfe6ff">agente</text></g>
+            <g class="wf-agent"><rect x="556" y="116" width="120" height="30" rx="8" fill="#0e1b26" stroke="#697B93" stroke-width="1.8"/><text x="616" y="136" text-anchor="middle" fill="#bfe6ff">agente</text></g>
+            <g class="wf-agent"><rect x="556" y="158" width="120" height="30" rx="8" fill="#0e1b26" stroke="#697B93" stroke-width="1.8"/><text x="616" y="178" text-anchor="middle" fill="#bfe6ff">agente …</text></g>
           </g>
           <!-- merge to result -->
-          <g fill="none" stroke="#fbbf24" stroke-width="2" opacity="0.65">
+          <g fill="none" stroke="#AA85B1" stroke-width="2" opacity="0.65">
             <path d="M676,48  C760,48 770,110 824,110" marker-end="url(#m1-ah)"/>
             <path d="M676,89  C760,89 770,110 824,110" marker-end="url(#m1-ah)"/>
             <path d="M676,131 C760,131 770,110 824,110" marker-end="url(#m1-ah)"/>
             <path d="M676,173 C760,173 770,110 824,110" marker-end="url(#m1-ah)"/>
           </g>
           <g filter="url(#m1-glow)"><rect x="824" y="82" width="150" height="56" rx="13" fill="#1f1604" stroke="url(#m1-amber)" stroke-width="2.5"/></g>
-          <text x="899" y="106" text-anchor="middle" fill="#fbbf24" font-family="Inter,sans-serif" font-weight="700" font-size="16">1 resultado</text>
+          <text x="899" y="106" text-anchor="middle" fill="#AA85B1" font-family="Inter,sans-serif" font-weight="700" font-size="16">1 resultado</text>
           <text x="899" y="125" text-anchor="middle" fill="#fcd9a0" font-family="Inter,sans-serif" font-size="12">mesclado</text>
         </svg>
       </div>
